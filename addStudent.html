@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Add Student</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Arial, sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+
+.container{
+
+    width:400px;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,0.3);
+
+}
+
+
+
+h2{
+
+    text-align:center;
+    color:#333;
+    margin-bottom:25px;
+
+}
+
+
+
+label{
+
+    color:#555;
+    font-weight:600;
+
+}
+
+
+
+input[type="text"],
+input[type="email"]{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:8px;
+    margin-bottom:18px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+}
+
+
+
+input:focus{
+
+    outline:none;
+
+    border-color:#667eea;
+
+}
+
+
+
+input[type="submit"]{
+
+    width:100%;
+
+    padding:13px;
+
+    background:#667eea;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+
+input[type="submit"]:hover{
+
+    background:#764ba2;
+
+}
+
+
+
+.back{
+
+    display:block;
+
+    text-align:center;
+
+    margin-top:20px;
+
+    text-decoration:none;
+
+    color:#667eea;
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h2>➕ Add Student</h2>
+
+
+<form action="AddStudentServlet" method="get">
+
+
+<label>Name</label>
+<input type="text" name="name" placeholder="Enter Student Name">
+
+
+<label>Email</label>
+<input type="email" name="email" placeholder="Enter Email">
+
+
+<label>Course</label>
+<input type="text" name="course" placeholder="Enter Course">
+
+
+<label>Mobile</label>
+<input type="text" name="mobile" placeholder="Enter Mobile Number">
+
+
+<input type="submit" value="Save Student">
+
+
+</form>
+
+
+<a class="back" href="homepage.html">
+← Back to Home
+</a>
+
+
+</div>
+
+
+</body>
+</html>
